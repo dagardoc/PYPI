@@ -1,0 +1,9 @@
+MANIFEST.in
+README.md
+setup.py
+pypi_daniel.egg-info/PKG-INFO
+pypi_daniel.egg-info/SOURCES.txt
+pypi_daniel.egg-info/dependency_links.txt
+pypi_daniel.egg-info/entry_points.txt
+pypi_daniel.egg-info/requires.txt
+pypi_daniel.egg-info/top_level.txt

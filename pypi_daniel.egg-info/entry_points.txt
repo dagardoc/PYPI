@@ -1,0 +1,2 @@
+[console_scripts]
+pipi_daniel = pipi_daniel.hola_mundo:main
